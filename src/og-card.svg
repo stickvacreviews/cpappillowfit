@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="sleepGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#102342" />
+      <stop offset="56%" stop-color="#1a3b6e" />
+      <stop offset="100%" stop-color="#235094" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#sleepGrad)" />
+  <rect x="64" y="64" width="1072" height="502" rx="22" fill="#f4f7fb" />
+  <rect x="110" y="114" width="430" height="44" rx="22" fill="#1a3b6e" />
+  <text x="136" y="143" fill="#ffffff" font-family="sans-serif" font-size="20" font-weight="700" letter-spacing="1">CPAP SLEEP THERAPY &amp; MASK FIT</text>
+  <text x="110" y="246" fill="#0f1d35" font-family="Georgia, serif" font-size="62" font-weight="700">CPAP Pillow &amp; Loft Fit</text>
+  <text x="110" y="314" fill="#475a75" font-family="sans-serif" font-size="30">Side-sleeper cutouts · Cervical loft height · Overhead hose lift</text>
+  <rect x="110" y="416" width="470" height="82" rx="14" fill="#e0f2fe" stroke="#0284c7" stroke-width="3" />
+  <text x="345" y="468" text-anchor="middle" fill="#0284c7" font-family="sans-serif" font-size="27" font-weight="700">Leak-Free Sizing &amp; Product Reviews</text>
+  <path d="M810 430 H1070" stroke="#102342" stroke-width="8" stroke-linecap="round" />
+  <path d="M830 422 C830 356 890 342 965 342 C1000 342 1018 358 1020 382 H1054 V422 Z" fill="#ffffff" stroke="#1a3b6e" stroke-width="6" />
+  <path d="M980 342 C1018 342 1044 362 1054 388 H1014 C1000 388 986 368 980 342 Z" fill="#e0f2fe" stroke="#0284c7" stroke-width="4" />
+  <path d="M998 220 C1048 220 1068 286 1020 326" fill="none" stroke="#0284c7" stroke-width="8" stroke-linecap="round" />
+  <circle cx="935" cy="306" r="46" fill="#1a3b6e" />
+</svg>

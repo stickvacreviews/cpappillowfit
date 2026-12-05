@@ -1,0 +1,14 @@
+{
+  "name": "cpappillowfit",
+  "version": "1.0.0",
+  "description": "Large-print CPAP pillow loft height calculator, mask cutout matcher, and side-by-side reviews for side sleepers and leak reduction.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "dev": "node scripts/dev.mjs"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

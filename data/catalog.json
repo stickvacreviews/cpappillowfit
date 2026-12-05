@@ -1,0 +1,205 @@
+[
+  {
+    "id": "contour-cpapmax-2",
+    "name": "Contour CPAPMax 2.0 Orthopedic Bed Pillow",
+    "brand": "Contour Living",
+    "category": "pillow",
+    "bestFor": "Adjustable 3-Layer Loft & All Sleep Positions",
+    "minLoftIn": 2.75,
+    "maxLoftIn": 5.25,
+    "loftLabel": "2.75\"–5.25\" (3 layers)",
+    "cutoutDepth": "deep",
+    "cutoutLabel": "Deep dual side cutouts",
+    "positions": ["side", "back", "stomach", "combo"],
+    "positionsLabel": "Side, Back, Stomach, Combo",
+    "maskCompat": ["nasal-pillows", "nasal-cradle", "full-face"],
+    "adjustableLayers": true,
+    "hasHoseTether": true,
+    "searchQuery": "Contour CPAPMax 2.0 Orthopedic CPAP Bed Pillow",
+    "specLine": "Loft: 2.75\"–5.25\" (3 Removable Layers) · Cutouts: Deep Mask Pockets + Built-In Hose Tether · Surfaces: Cooling 3D Mesh / Plush Fiberfill",
+    "reviewSummary": "Widely regarded as the most adaptable CPAP pillow on the market, the CPAPMax 2.0 lets you unzip and remove three internal foam slabs to dial in anything from a slim 2.75-inch stomach-sleeper profile up to a supportive 5.25-inch broad-shoulder side loft. Flip it between ventilated cooling memory foam and plush fiberfill while clipping your tubing into its integrated tether loop.",
+    "pros": [
+      "Three removable height layers fine-tune loft for narrow, average, or broad shoulders",
+      "Deep dual mask cutouts prevent silicone cushion shifting for full-face and nasal frames",
+      "Dual-sided cooling 3D mesh and soft fiberfill cover plus integrated hose tether"
+    ],
+    "cons": [
+      "Firm orthopedic center feels structured if you prefer a sink-in down pillow feel",
+      "Custom contoured shape requires dedicated CPAPMax pillowcases for a snug fit"
+    ]
+  },
+  {
+    "id": "lunderg-cpap-side",
+    "name": "Lunderg CPAP Pillow for Side Sleepers",
+    "brand": "Lunderg",
+    "category": "pillow",
+    "bestFor": "Full-Face & Nasal Side Sleepers",
+    "minLoftIn": 3.8,
+    "maxLoftIn": 4.8,
+    "loftLabel": "3.8\"–4.8\" (dual height)",
+    "cutoutDepth": "deep",
+    "cutoutLabel": "Deep sculpted side recesses",
+    "positions": ["side", "back", "combo"],
+    "positionsLabel": "Side, Back, Combo",
+    "maskCompat": ["nasal-pillows", "nasal-cradle", "full-face"],
+    "adjustableLayers": true,
+    "hasHoseTether": false,
+    "searchQuery": "Lunderg CPAP Pillow for Side Sleepers Memory Foam",
+    "specLine": "Loft: 3.8\"–4.8\" (Removable Bottom Layer) · Cutouts: Deep Sculpted Mask Channels · Extras: Two Washable Pillowcases Included",
+    "reviewSummary": "Purpose-built for side and combination sleepers fighting noisy mask blowouts, the Lunderg CPAP Pillow pairs slow-rebound memory foam with generously scalloped side cutouts that let bulky full-face masks hang freely in open air. It ships with a removable thickness pad and two breathable comfort covers so laundry day never leaves you back on a standard pillow.",
+    "pros": [
+      "Generous side mask channels suspend both full-face elbows and nasal cradles cleanly",
+      "Dual-height insert adjusts smoothly between 3.8\" and 4.8\" for combo and side sleepers",
+      "Includes two zippered washable pillowcases (standard + cooling fabric) out of the box"
+    ],
+    "cons": [
+      "Minimum 3.8-inch loft is too tall for dedicated stomach sleepers",
+      "Slightly narrower overall footprint than a standard queen pillow"
+    ]
+  },
+  {
+    "id": "endurimed-cpap-foam",
+    "name": "EnduriMed CPAP Memory Foam Pillow",
+    "brand": "EnduriMed",
+    "category": "pillow",
+    "bestFor": "Wide Dual Mask Pockets & Firm Cervical Support",
+    "minLoftIn": 3.5,
+    "maxLoftIn": 5.0,
+    "loftLabel": "3.5\"–5.0\" (insert)",
+    "cutoutDepth": "deep",
+    "cutoutLabel": "Wide dual mask pockets",
+    "positions": ["side", "back", "combo"],
+    "positionsLabel": "Side, Back, Combo",
+    "maskCompat": ["nasal-pillows", "nasal-cradle", "full-face"],
+    "adjustableLayers": true,
+    "hasHoseTether": false,
+    "searchQuery": "EnduriMed CPAP Comfort Pillow Adjustable Memory Foam",
+    "specLine": "Loft: 3.5\"–5.0\" (Adjustable Foam Insert) · Cutouts: Extra-Wide Dual Side Pockets · Core: CertiPUR-US Supportive Memory Foam",
+    "reviewSummary": "If your head tends to drift forward during the night and bump into tight cutouts, EnduriMed's wide dual pockets offer extra horizontal breathing room for headgear straps and exhalation ports. Its higher-density memory foam resists flattening under heavier heads or higher therapy pressures, maintaining a level cervical spine until morning.",
+    "pros": [
+      "Extra-wide dual side pockets reduce accidental cushion nudges when turning sides",
+      "Supportive high-density CertiPUR-US foam holds loft steadily without bottoming out",
+      "Removable bottom insert adapts between medium back support and taller side loft"
+    ],
+    "cons": [
+      "Firmer memory foam takes 2–3 nights of break-in to feel natural under the ear",
+      "No built-in tubing loop — best paired with an overhead hose lift for active movers"
+    ]
+  },
+  {
+    "id": "snugell-cpap-slim",
+    "name": "Snugell CPAP Pillow with Contoured Cutouts",
+    "brand": "Snugell",
+    "category": "pillow",
+    "bestFor": "Slim Loft for Back & Stomach Sleepers",
+    "minLoftIn": 3.0,
+    "maxLoftIn": 4.0,
+    "loftLabel": "3.0\"–4.0\" (slim profile)",
+    "cutoutDepth": "moderate",
+    "cutoutLabel": "Contoured low-profile cutouts",
+    "positions": ["back", "stomach", "side"],
+    "positionsLabel": "Back, Stomach, Narrow Side",
+    "maskCompat": ["nasal-pillows", "nasal-cradle", "full-face"],
+    "adjustableLayers": false,
+    "hasHoseTether": false,
+    "searchQuery": "Snugell CPAP Pillow Contoured Memory Foam Cutouts",
+    "specLine": "Loft: 3.0\"–4.0\" Dual-Edge Contour · Foam: CertiPUR-US Ventilated Memory Foam · Cover: Breathable Removable Zippered Knit",
+    "reviewSummary": "Many CPAP pillows sit too high for back sleepers (tilting the chin down) or stomach sleepers (straining the upper neck). Snugell solves that with a slimmer 3-to-4-inch CertiPUR-US memory foam core and gently angled mask cutouts that keep airways open for back, stomach, and narrower-shouldered side sleepers.",
+    "pros": [
+      "Slim 3.0\"–4.0\" profile prevents chin-tuck airway narrowing for back and stomach sleepers",
+      "CertiPUR-US memory foam with ventilated airflow channels stays cooler through the night",
+      "Soft curved edges feel closer to a familiar bed pillow than rigid wedge designs"
+    ],
+    "cons": [
+      "Fixed height without extra riser layers — too low for broad-shouldered side sleepers",
+      "Moderate cutout depth offers less pocket room for very bulky full-face elbows"
+    ]
+  },
+  {
+    "id": "pursleep-cozyhose-boss",
+    "name": "Pur-Sleep CozyHose Boss Overhead CPAP Hose Lift",
+    "brand": "Pur-Sleep",
+    "category": "hose-lift",
+    "bestFor": "Eliminating Tube Drag for Active Side Sleepers",
+    "minLoftIn": 0,
+    "maxLoftIn": 0,
+    "loftLabel": "Hose Suspension",
+    "cutoutDepth": "none",
+    "cutoutLabel": "Overhead 360° swing arm",
+    "positions": ["side", "back", "stomach", "combo"],
+    "positionsLabel": "All Positions (Essential Side/Combo)",
+    "maskCompat": ["nasal-pillows", "nasal-cradle", "full-face"],
+    "adjustableLayers": false,
+    "hasHoseTether": true,
+    "searchQuery": "Pur-Sleep CozyHose Boss CPAP Hose Management Lift",
+    "specLine": "Mount: Under-Mattress Base or Wall Bracket · Reach: Collapsible Swing Arm · Compatibility: Standard & Heated CPAP Tubing",
+    "reviewSummary": "Even the best cutout pillow cannot stop a heavy heated hose hanging off the nightstand from pulling your mask sideways every time you roll over. The CozyHose Boss suspends CPAP tubing cleanly above your pillow on a flexible fiberglass arm, creating zero-gravity slack that stops nocturnal hose tugs and keeps rainout condensation draining back toward the humidifier.",
+    "pros": [
+      "Suspends tubing overhead so you can switch sides smoothly with zero sideways mask pull",
+      "Helps heated-hose condensation drain back toward the machine instead of splashing the mask",
+      "Collapses flat into a compact travel pouch for hotel stays and RV trips"
+    ],
+    "cons": [
+      "Requires either tucking the base under a mattress or mounting above the headboard",
+      "Adds an extra bed-frame silhouette if you prefer a completely hidden CPAP setup"
+    ]
+  },
+  {
+    "id": "knightsbridge-chin-strap",
+    "name": "Knightsbridge Dual-Band CPAP Chin Strap",
+    "brand": "Knightsbridge Sleep Solutions",
+    "category": "chin-strap",
+    "bestFor": "Stopping Mouth Leaks Without Jaw Pushback",
+    "minLoftIn": 0,
+    "maxLoftIn": 0,
+    "loftLabel": "Vertical Dual-Band",
+    "cutoutDepth": "none",
+    "cutoutLabel": "Full-cap vertical lift",
+    "positions": ["side", "back", "stomach", "combo"],
+    "positionsLabel": "All Positions (Mouth Breathers)",
+    "maskCompat": ["nasal-pillows", "nasal-cradle"],
+    "adjustableLayers": false,
+    "hasHoseTether": false,
+    "searchQuery": "Knightsbridge Dual Band CPAP Chin Strap",
+    "specLine": "Lift Vector: True Vertical Dual-Band · Material: Breathable Cotton/Mesh Cap · Sizes: Small through Extra-Large",
+    "reviewSummary": "Conventional single-band chin straps wrap around the back of the head and pull the jaw backward, which can worsen airway crowding and jaw soreness. The Knightsbridge Dual-Band anchors over the crown of the head to lift straight upward beneath the chin, stopping dry mouth and high leak rates so nasal-mask users stay sealed all night.",
+    "pros": [
+      "Lifts vertically beneath the jaw instead of pushing the chin backward into the airway",
+      "Dual elastic and non-elastic straps let you dial in gentle tension without pressure points",
+      "Stays anchored securely all night without slipping off the crown like narrow neoprene bands"
+    ],
+    "cons": [
+      "Full-cap styling retains slightly more scalp warmth than minimalist single-strap loops",
+      "Should not be worn when severe nasal congestion blocks comfortable nose breathing"
+    ]
+  },
+  {
+    "id": "snugell-strap-liners",
+    "name": "Snugell Universal Soft CPAP Mask Strap Covers & Cushion Liners",
+    "brand": "Snugell",
+    "category": "accessory",
+    "bestFor": "Preventing Red Marks, Cheek Pinching & Micro-Leaks",
+    "minLoftIn": 0,
+    "maxLoftIn": 0,
+    "loftLabel": "Comfort & Seal Liner",
+    "cutoutDepth": "none",
+    "cutoutLabel": "Universal headgear & cushion fit",
+    "positions": ["side", "back", "stomach", "combo"],
+    "positionsLabel": "All Positions (High Pressure / Sensitive Skin)",
+    "maskCompat": ["nasal-pillows", "nasal-cradle", "full-face"],
+    "adjustableLayers": false,
+    "hasHoseTether": false,
+    "searchQuery": "Snugell Universal CPAP Mask Strap Covers and Cushion Liners",
+    "specLine": "Material: Soft Moisture-Wicking Microfleece & Cotton Blend · Fit: Hook-and-Loop Wrap · Care: Machine Washable",
+    "reviewSummary": "Higher CPAP pressures often tempt sleepers into over-tightening headgear, causing morning cheek creases and noisy silicone farting leaks against facial oils or stubble. Adding soft strap sleeves and absorbent cushion liners diffuses cheek pressure, wicks sweat, and stabilizes micro-leaks without cranking straps tighter.",
+    "pros": [
+      "Prevents morning cheek indentations, silicone rash, and strap friction when side sleeping",
+      "Moisture-wicking fabric absorbs facial oils that cause silicone cushions to slip at ≥13 cmH2O",
+      "Universal hook-and-loop wrap installs in seconds across ResMed and Philips style headgear"
+    ],
+    "cons": [
+      "Needs regular weekly rinsing or washing to keep fabrics fresh and oil-free",
+      "Adds slight bulk to very narrow cheek frames — adjust headgear tension down slightly"
+    ]
+  }
+]
